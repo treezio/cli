@@ -70,6 +70,21 @@ A Nix flake is also available at `github:googleworkspace/cli`
 nix run github:googleworkspace/cli
 ```
 
+An asdf plugin is available at `https://github.com/treezio/asdf-gws`
+
+```bash
+asdf plugin add gws https://github.com/treezio/asdf-gws.git
+
+# Show all installable versions
+asdf list-all gws
+
+# Install specific version
+asdf install gws latest
+
+# Set a version globally (on your ~/.tool-versions file)
+asdf set --home gws latest
+```
+
 ## Quick Start
 
 ```bash
